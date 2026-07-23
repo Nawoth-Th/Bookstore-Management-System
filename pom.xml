@@ -17,7 +17,7 @@
       <jakarta.servlet.jsp.version>4.0.0</jakarta.servlet.jsp.version>
       <jakarta.servlet.jsp.jstl.version>3.0.1</jakarta.servlet.jsp.jstl.version>
       <jakarta.el.version>6.0.0</jakarta.el.version>
-      <jackson.version>2.16.0</jackson.version>
+      <jackson.version>2.18.9</jackson.version>
       <slf4j.version>2.0.9</slf4j.version>
       <logback.version>1.4.11</logback.version>
   </properties>
